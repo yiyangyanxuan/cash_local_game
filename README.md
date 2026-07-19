@@ -1,0 +1,2 @@
+# cash_local_game
+一款本地部署的python架构的重仔游戏
