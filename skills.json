@@ -1,0 +1,2066 @@
+{
+    "小破": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "冰",
+        "respective_defence": "小防"
+    },
+    "小霆": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "火",
+        "respective_defence": "小防"
+    },
+    "小砸": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "木",
+        "respective_defence": "小防"
+    },
+    "一星": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "驴",
+        "respective_defence": "小防"
+    },
+    "小杀": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "超火",
+        "respective_defence": "小防"
+    },
+    "一批": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "风",
+        "respective_defence": "小防"
+    },
+    "小单拍": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 1,
+        "grade": 1,
+        "attribute": "花",
+        "respective_defence": "小防"
+    },
+    "破空": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "冰",
+        "respective_defence": "小防"
+    },
+    "雷霆": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "火",
+        "respective_defence": "小防"
+    },
+    "绝砸": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "木",
+        "respective_defence": "小防"
+    },
+    "三星": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 3,
+        "grade": 2,
+        "attribute": "驴",
+        "respective_defence": "小防"
+    },
+    "惊涛": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "超火",
+        "respective_defence": "小防"
+    },
+    "三批": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 3,
+        "grade": 2,
+        "attribute": "风",
+        "respective_defence": "小防"
+    },
+    "大单拍": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "花",
+        "respective_defence": "中防"
+    },
+    "开山": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "毒",
+        "respective_defence": "小防"
+    },
+    "泡泡": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "龙",
+        "respective_defence": "小防"
+    },
+    "戒齿": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 2,
+        "attribute": "虎",
+        "respective_defence": "小防"
+    },
+    "淬砍": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "冰",
+        "respective_defence": "中防"
+    },
+    "二莲": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "火",
+        "respective_defence": "中防"
+    },
+    "死砸": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "木",
+        "respective_defence": "中防"
+    },
+    "六星": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 6,
+        "grade": 3,
+        "attribute": "驴",
+        "respective_defence": "中防"
+    },
+    "鬼影": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "超火",
+        "respective_defence": "中防"
+    },
+    "六批": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 6,
+        "grade": 3,
+        "attribute": "风",
+        "respective_defence": "中防"
+    },
+    "双拍": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "花",
+        "respective_defence": "中防"
+    },
+    "一炸": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "毒",
+        "respective_defence": "中防"
+    },
+    "莲荡": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "龙",
+        "respective_defence": "中防"
+    },
+    "暴挖": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 4,
+        "grade": 3,
+        "attribute": "虎",
+        "respective_defence": "中防"
+    },
+    "寒流": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "冰",
+        "respective_defence": "大防"
+    },
+    "四莲": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "火",
+        "respective_defence": "大防"
+    },
+    "森罗万象": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "木",
+        "respective_defence": "大防"
+    },
+    "十二星": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 12,
+        "grade": 4,
+        "attribute": "驴",
+        "respective_defence": "大防"
+    },
+    "鬼哭": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "超火",
+        "respective_defence": "大防"
+    },
+    "千刀": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 12,
+        "grade": 4,
+        "attribute": "风",
+        "respective_defence": "大防"
+    },
+    "四拍": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "花",
+        "respective_defence": "大防"
+    },
+    "三炸": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "毒",
+        "respective_defence": "大防"
+    },
+    "龙王异次元": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "龙",
+        "respective_defence": "大防"
+    },
+    "下山": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 8,
+        "grade": 4,
+        "attribute": "虎",
+        "respective_defence": "大防"
+    },
+    "双寒": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "冰",
+        "respective_defence": "一气万能挡"
+    },
+    "八莲": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "火",
+        "respective_defence": "一气万能挡"
+    },
+    "双重森罗万象": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "木",
+        "respective_defence": "一气万能挡"
+    },
+    "小驴(占位100）": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "驴",
+        "respective_defence": "一气万能挡"
+    },
+    "双鬼": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "超火",
+        "respective_defence": "一气万能挡"
+    },
+    "双刀": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 24,
+        "grade": 5,
+        "attribute": "风",
+        "respective_defence": "一气万能挡"
+    },
+    "八拍": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "花",
+        "respective_defence": "一气万能挡"
+    },
+    "六炸": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "毒",
+        "respective_defence": "一气万能挡"
+    },
+    "双重龙王异次元": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "龙",
+        "respective_defence": "一气万能挡"
+    },
+    "双重下山": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 16,
+        "grade": 5,
+        "attribute": "虎",
+        "respective_defence": "一气万能挡"
+    },
+    "四寒": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "冰",
+        "respective_defence": "二气万能挡"
+    },
+    "红月": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "火",
+        "respective_defence": "二气万能挡"
+    },
+    "四重森罗万象": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "木",
+        "respective_defence": "二气万能挡"
+    },
+    "小驴（占位200）": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "驴",
+        "respective_defence": "二气万能挡"
+    },
+    "四鬼": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "超火",
+        "respective_defence": "二气万能挡"
+    },
+    "四刀": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 48,
+        "grade": 6,
+        "attribute": "风",
+        "respective_defence": "二气万能挡"
+    },
+    "十六拍": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "花",
+        "respective_defence": "二气万能挡"
+    },
+    "十二炸": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "毒",
+        "respective_defence": "二气万能挡"
+    },
+    "四重下山": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 32,
+        "grade": 6,
+        "attribute": "虎",
+        "respective_defence": "二气万能挡"
+    },
+    "二星": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 2,
+        "grade": 1.5,
+        "attribute": "驴",
+        "respective_defence": "小防"
+    },
+    "二批": {
+        "attack": 1,
+        "defence": 1,
+        "skill_point": 2,
+        "grade": 1.5,
+        "attribute": "风",
+        "respective_defence": "小防"
+    },
+    "1轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 1,
+        "grade": 1.05,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "2轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 1.1,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "3轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 3,
+        "grade": 1.15,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "4轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 4,
+        "grade": 1.2,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "5轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 5,
+        "grade": 1.25,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "6轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 6,
+        "grade": 1.3,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "7轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 7,
+        "grade": 1.35,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "8轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 8,
+        "grade": 1.4,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "9轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 9,
+        "grade": 1.45,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "10轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 10,
+        "grade": 1.5,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "11轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 11,
+        "grade": 1.55,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "12轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 12,
+        "grade": 1.6,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "13轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 13,
+        "grade": 1.65,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "14轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 14,
+        "grade": 1.7,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "15轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 15,
+        "grade": 1.75,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "16轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 16,
+        "grade": 1.8,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "17轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 17,
+        "grade": 1.85,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "18轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 18,
+        "grade": 1.9,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "19轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 19,
+        "grade": 1.95,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "20轰": {
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 20,
+        "grade": 2.0,
+        "attribute": "高驴",
+        "respective_defence": "小防"
+    },
+    "21轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 21,
+        "grade": 2.05,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "22轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 22,
+        "grade": 2.1,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "23轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 23,
+        "grade": 2.15,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "24轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 24,
+        "grade": 2.2,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "25轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 25,
+        "grade": 2.25,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "26轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 26,
+        "grade": 2.3,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "27轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 27,
+        "grade": 2.35,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "28轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 28,
+        "grade": 2.4,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "29轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 29,
+        "grade": 2.45,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "30轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 30,
+        "grade": 2.5,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "31轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 31,
+        "grade": 2.55,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "32轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 32,
+        "grade": 2.6,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "33轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 33,
+        "grade": 2.65,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "34轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 34,
+        "grade": 2.7,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "35轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 35,
+        "grade": 2.75,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "36轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 36,
+        "grade": 2.8,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "37轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 37,
+        "grade": 2.85,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "38轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 38,
+        "grade": 2.9,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "39轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 39,
+        "grade": 2.95,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "40轰": {
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 40,
+        "grade": 3.0,
+        "attribute": "高驴",
+        "respective_defence": "中防"
+    },
+    "41轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 41,
+        "grade": 3.025,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "42轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 42,
+        "grade": 3.05,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "43轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 43,
+        "grade": 3.075,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "44轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 44,
+        "grade": 3.1,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "45轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 45,
+        "grade": 3.125,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "46轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 46,
+        "grade": 3.15,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "47轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 47,
+        "grade": 3.175,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "48轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 48,
+        "grade": 3.2,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "49轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 49,
+        "grade": 3.225,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "50轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 50,
+        "grade": 3.25,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "51轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 51,
+        "grade": 3.275,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "52轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 52,
+        "grade": 3.3,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "53轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 53,
+        "grade": 3.325,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "54轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 54,
+        "grade": 3.35,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "55轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 55,
+        "grade": 3.375,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "56轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 56,
+        "grade": 3.4,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "57轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 57,
+        "grade": 3.425,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "58轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 58,
+        "grade": 3.45,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "59轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 59,
+        "grade": 3.475,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "60轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 60,
+        "grade": 3.5,
+        "attribute": "高驴",
+        "respective_defence": "大防"
+    },
+    "61轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 61,
+        "grade": 3.525,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "62轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 62,
+        "grade": 3.55,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "63轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 63,
+        "grade": 3.575,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "64轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 64,
+        "grade": 3.6,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "65轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 65,
+        "grade": 3.625,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "66轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 66,
+        "grade": 3.65,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "67轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 67,
+        "grade": 3.675,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "68轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 68,
+        "grade": 3.7,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "69轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 69,
+        "grade": 3.725,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "70轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 70,
+        "grade": 3.75,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "71轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 71,
+        "grade": 3.775,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "72轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 72,
+        "grade": 3.8,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "73轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 73,
+        "grade": 3.825,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "74轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 74,
+        "grade": 3.85,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "75轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 75,
+        "grade": 3.875,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "76轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 76,
+        "grade": 3.9,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "77轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 77,
+        "grade": 3.925,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "78轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 78,
+        "grade": 3.95,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "79轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 79,
+        "grade": 3.975,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "80轰": {
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 80,
+        "grade": 4.0,
+        "attribute": "高驴",
+        "respective_defence": "一气万能挡"
+    },
+    "81轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 81,
+        "grade": 4.05,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "82轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 82,
+        "grade": 4.1,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "83轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 83,
+        "grade": 4.15,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "84轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 84,
+        "grade": 4.2,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "85轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 85,
+        "grade": 4.25,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "86轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 86,
+        "grade": 4.3,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "87轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 87,
+        "grade": 4.35,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "88轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 88,
+        "grade": 4.4,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "89轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 89,
+        "grade": 4.45,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "90轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 90,
+        "grade": 4.5,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "91轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 91,
+        "grade": 4.55,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "92轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 92,
+        "grade": 4.6,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "93轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 93,
+        "grade": 4.65,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "94轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 94,
+        "grade": 4.7,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "95轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 95,
+        "grade": 4.75,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "96轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 96,
+        "grade": 4.8,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "97轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 97,
+        "grade": 4.85,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "98轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 98,
+        "grade": 4.9,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "99轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 99,
+        "grade": 4.95,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "100轰": {
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 100,
+        "grade": 5.0,
+        "attribute": "高驴",
+        "respective_defence": "二气万能挡"
+    },
+    "101轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 101,
+        "grade": 5.01,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "102轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 102,
+        "grade": 5.02,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "103轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 103,
+        "grade": 5.03,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "104轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 104,
+        "grade": 5.04,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "105轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 105,
+        "grade": 5.05,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "106轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 106,
+        "grade": 5.06,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "107轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 107,
+        "grade": 5.07,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "108轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 108,
+        "grade": 5.08,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "109轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 109,
+        "grade": 5.09,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "110轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 110,
+        "grade": 5.1,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "111轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 111,
+        "grade": 5.11,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "112轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 112,
+        "grade": 5.12,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "113轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 113,
+        "grade": 5.13,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "114轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 114,
+        "grade": 5.14,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "115轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 115,
+        "grade": 5.15,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "116轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 116,
+        "grade": 5.16,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "117轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 117,
+        "grade": 5.17,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "118轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 118,
+        "grade": 5.18,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "119轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 119,
+        "grade": 5.19,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "120轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 120,
+        "grade": 5.2,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "121轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 121,
+        "grade": 5.21,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "122轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 122,
+        "grade": 5.22,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "123轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 123,
+        "grade": 5.23,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "124轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 124,
+        "grade": 5.24,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "125轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 125,
+        "grade": 5.25,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "126轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 126,
+        "grade": 5.26,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "127轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 127,
+        "grade": 5.27,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "128轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 128,
+        "grade": 5.28,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "129轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 129,
+        "grade": 5.29,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "130轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 130,
+        "grade": 5.3,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "131轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 131,
+        "grade": 5.31,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "132轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 132,
+        "grade": 5.32,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "133轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 133,
+        "grade": 5.33,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "134轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 134,
+        "grade": 5.34,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "135轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 135,
+        "grade": 5.35,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "136轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 136,
+        "grade": 5.36,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "137轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 137,
+        "grade": 5.37,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "138轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 138,
+        "grade": 5.38,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "139轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 139,
+        "grade": 5.39,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "140轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 140,
+        "grade": 5.4,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "141轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 141,
+        "grade": 5.41,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "142轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 142,
+        "grade": 5.42,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "143轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 143,
+        "grade": 5.43,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "144轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 144,
+        "grade": 5.44,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "145轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 145,
+        "grade": 5.45,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "146轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 146,
+        "grade": 5.46,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "147轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 147,
+        "grade": 5.47,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "148轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 148,
+        "grade": 5.48,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "149轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 149,
+        "grade": 5.49,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "150轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 150,
+        "grade": 5.5,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "151轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 151,
+        "grade": 5.51,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "152轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 152,
+        "grade": 5.52,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "153轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 153,
+        "grade": 5.53,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "154轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 154,
+        "grade": 5.54,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "155轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 155,
+        "grade": 5.55,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "156轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 156,
+        "grade": 5.56,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "157轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 157,
+        "grade": 5.57,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "158轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 158,
+        "grade": 5.58,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "159轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 159,
+        "grade": 5.59,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "160轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 160,
+        "grade": 5.6,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "161轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 161,
+        "grade": 5.61,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "162轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 162,
+        "grade": 5.62,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "163轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 163,
+        "grade": 5.63,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "164轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 164,
+        "grade": 5.64,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "165轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 165,
+        "grade": 5.65,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "166轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 166,
+        "grade": 5.66,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "167轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 167,
+        "grade": 5.67,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "168轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 168,
+        "grade": 5.68,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "169轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 169,
+        "grade": 5.69,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "170轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 170,
+        "grade": 5.7,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "171轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 171,
+        "grade": 5.71,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "172轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 172,
+        "grade": 5.72,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "173轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 173,
+        "grade": 5.73,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "174轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 174,
+        "grade": 5.74,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "175轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 175,
+        "grade": 5.75,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "176轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 176,
+        "grade": 5.76,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "177轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 177,
+        "grade": 5.77,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "178轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 178,
+        "grade": 5.78,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "179轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 179,
+        "grade": 5.79,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "180轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 180,
+        "grade": 5.8,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "181轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 181,
+        "grade": 5.81,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "182轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 182,
+        "grade": 5.82,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "183轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 183,
+        "grade": 5.83,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "184轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 184,
+        "grade": 5.84,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "185轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 185,
+        "grade": 5.85,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "186轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 186,
+        "grade": 5.86,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "187轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 187,
+        "grade": 5.87,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "188轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 188,
+        "grade": 5.88,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "189轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 189,
+        "grade": 5.89,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "190轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 190,
+        "grade": 5.9,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "191轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 191,
+        "grade": 5.91,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "192轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 192,
+        "grade": 5.92,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "193轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 193,
+        "grade": 5.93,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "194轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 194,
+        "grade": 5.94,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "195轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 195,
+        "grade": 5.95,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "196轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 196,
+        "grade": 5.96,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "197轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 197,
+        "grade": 5.97,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "198轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 198,
+        "grade": 5.98,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "199轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 199,
+        "grade": 5.99,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    },
+    "200轰": {
+        "attack": 5,
+        "defence": 6,
+        "skill_point": 200,
+        "grade": 6.0,
+        "attribute": "高驴",
+        "respective_defence": "三气万能挡"
+    }
+}

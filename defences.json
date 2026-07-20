@@ -1,0 +1,26 @@
+{
+    "小防": {
+        "cash": 0,
+        "defence": 0
+    },
+    "中防": {
+        "cash": 0,
+        "defence": 0
+    },
+    "大防": {
+        "cash": 0,
+        "defence": 0
+    },
+    "一气万能挡": {
+        "cash": 1,
+        "defence": 3
+    },
+    "二气万能挡": {
+        "cash": 2,
+        "defence": 4
+    },
+    "三气万能挡": {
+        "cash": 3,
+        "defence": 5
+    }
+}
