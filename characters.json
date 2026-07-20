@@ -1,0 +1,290 @@
+{
+    "超逼": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 1,
+        "attribute": "冰"
+    },
+    "胡烧": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 1,
+        "attribute": "火"
+    },
+    "吊吊": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 1,
+        "attribute": "木"
+    },
+    "驴驴": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 3,
+        "grade": 1,
+        "attribute": "驴"
+    },
+    "尖逼": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 1,
+        "attribute": "超火"
+    },
+    "刮风": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 3,
+        "grade": 1,
+        "attribute": "风"
+    },
+    "开花": {
+        "cash": 1,
+        "attack": 1,
+        "defence": 2,
+        "skill_point": 2,
+        "grade": 1,
+        "attribute": "花"
+    },
+    "风雪": {
+        "cash": 2,
+        "attack": 0,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "冰"
+    },
+    "嘎水": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "火"
+    },
+    "森林": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "木"
+    },
+    "急驴": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 12,
+        "grade": 2,
+        "attribute": "驴"
+    },
+    "月神": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "超火"
+    },
+    "飓风": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 12,
+        "grade": 2,
+        "attribute": "风"
+    },
+    "金开": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "花"
+    },
+    "摸摸": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "毒"
+    },
+    "歹虎": {
+        "cash": 2,
+        "attack": 2,
+        "defence": 3,
+        "skill_point": 8,
+        "grade": 2,
+        "attribute": "虎"
+    },
+    "冰山": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "冰"
+    },
+    "力莲": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "火"
+    },
+    "大森": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "木"
+    },
+    "七彩驴": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 100,
+        "grade": 3,
+        "attribute": "高驴"
+    },
+    "机械神": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "超火"
+    },
+    "两盾": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 24,
+        "grade": 3,
+        "attribute": "风"
+    },
+    "花仙": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "花"
+    },
+    "金刚": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "毒"
+    },
+    "彪龙": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "龙"
+    },
+    "猛虎": {
+        "cash": 3,
+        "attack": 3,
+        "defence": 4,
+        "skill_point": 16,
+        "grade": 3,
+        "attribute": "虎"
+    },
+    "风雨雷电": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "冰"
+    },
+    "雷暴": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "火"
+    },
+    "黄金吊吊": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "木"
+    },
+    "八卦驴": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 200,
+        "grade": 4,
+        "attribute": "高驴"
+    },
+    "黄金尖逼": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "超火"
+    },
+    "黄金揉风": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 48,
+        "grade": 4,
+        "attribute": "风"
+    },
+    "花王": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "花"
+    },
+    "毒王": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "毒"
+    },
+    "大火龙": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "龙"
+    },
+    "虎王": {
+        "cash": 4,
+        "attack": 4,
+        "defence": 5,
+        "skill_point": 32,
+        "grade": 4,
+        "attribute": "虎"
+    }
+}
